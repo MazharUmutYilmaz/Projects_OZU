@@ -11,6 +11,8 @@
   -> Developed Senior Project “Smart Power Meter” aims to measure power consumption of a variety of plugs by using
  Resonant Inductive Coupling Method with Arduino Uno and Arduino Nano using C programming language wirelessly.
 
+  -> It is based on Faraday's Principles.
+
  
 **_Electric Motorcycle Startup Group Leader_**
 
