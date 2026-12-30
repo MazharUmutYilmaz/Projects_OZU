@@ -14,17 +14,17 @@
   -> It is based on Faraday's Principles.
 
  
-**_Electric Motorcycle Startup Group Leader_**
+**_Electric Motorcycle Startup_**
 
 
-  ->	Conducted “Electric Motorcycle” Startup Group Leader.
+  ->	Conducted “Electric Motorcycle” Startup as Group Leader.
 
 
-  -> Led team of 4 to conducted competitive analysis and built partnership for startup which used Electric Motorcycle 
+  -> Led team of 4 to conduct competitive analysis and built partnership for startup which used Electric Motorcycle 
 and supplied a solution for transportation problem in Istanbul.
 
 
-  -> During startup business analysis and market research were conducted via some forecasting methods.
+  -> During startup business analysis and market research were conducted via some forecasting methods and customer persona was prepared for potential customer(s).
 
 
 **_Robotic Arm Project_**
