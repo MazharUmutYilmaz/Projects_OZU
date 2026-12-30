@@ -17,7 +17,7 @@
 **_Electric Motorcycle Startup Group Leader_**
 
 
-  ->	Collaborated “Electric Motorcycle” Startup Group Leader.
+  ->	Conducted “Electric Motorcycle” Startup Group Leader.
 
 
   -> Led team of 4 to conducted competitive analysis and built partnership for startup which used Electric Motorcycle 
